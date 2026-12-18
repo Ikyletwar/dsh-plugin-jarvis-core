@@ -1,0 +1,3 @@
+- insert:
+    - id: jarvis-core
+      name: '@local/dsh-plugin-jarvis-core'
